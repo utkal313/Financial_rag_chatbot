@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Analysis Chatbot - Happiest Minds</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="logo">💰 Financial Bot</h1>
+                <!-- <p class="subtitle">AI-Powered Analysis</p> -->
+            </div>
+
+            <!-- Chat History -->
+            <div class="chat-history-section">
+                <div class="chat-history-header">
+                    <h3>💬 Chat History</h3>
+                    <button id="deleteChatHistoryBtn" class="delete-history-btn" title="Delete all chat history">✕</button>
+                </div>
+                <div id="chatHistoryList" class="chat-history-list">
+                    <p class="empty-history">No chat history yet</p>
+                </div>
+            </div>
+
+            <!-- Settings -->
+
+            <!-- Actions -->
+            <div class="actions-section">
+                <button id="clearChatBtn" class="action-button clear-btn">
+                    🗑️ Clear Chat
+                </button>
+                <button id="deleteDocsBtn" class="action-button delete-btn">
+                    ❌ Delete Docs
+                </button>
+                <button id="healthBtn" class="action-button health-btn">
+                    ❤️ Health Check
+                </button>
+            </div>
+
+            <!-- Footer -->
+            <div class="sidebar-footer">
+                <p class="version">v1.0.0</p>
+                <p class="info-text">financial document analysis</p>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <!-- Header -->
+            <header class="chat-header">
+                <div class="header-content">
+                    <h1>💬 Financial Analysis Chat</h1>
+                    <p class="header-subtitle">Ask questions about your financial documents</p>
+                </div>
+                <div class="header-actions">
+                    <span id="connectionStatus" class="connection-status connected">● Connected</span>
+                </div>
+            </header>
+
+            <!-- Messages Area -->
+            <div id="messagesContainer" class="messages-container">
+                <div class="welcome-message">
+                    <div class="welcome-icon">💼</div>
+                    <h2>Welcome to Financial Analysis Bot</h2>
+                    <p>Upload a PDF document and ask questions about it.</p>
+                    <ul class="example-questions">
+                        <li>👉 Example: "What is the total revenue?"</li>
+                        <li>👉 Example: "Show me the profit margin"</li>
+                        <li>👉 Example: "What are the main segments?"</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <footer class="chat-footer">
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="queryInput" 
+                        class="query-input" 
+                        placeholder="Ask a question about your document..."
+                        autocomplete="off"
+                    >
+                    <button id="sendBtn" class="send-button" title="Send message (Enter)">
+                        ➤
+                    </button>
+                </div>
+                <div id="inputStatus" class="input-status"></div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Modal for Source Details -->
+    <div id="sourceModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>📄 Source Information</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div id="sourceDetails" class="modal-body">
+                <!-- Source details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div id="loadingSpinner" class="loading-spinner">
+        <div class="spinner-content">
+            <div class="spinner"></div>
+            <p>Processing...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
